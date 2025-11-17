@@ -1,0 +1,26 @@
+<odoo>
+    <record id="view_stock_by_location_tree" model="ir.ui.view">
+        <field name="name">stock.by.location.result.tree</field>
+        <field name="model">stock.by.location.result</field>
+        <field name="arch" type="xml">
+            <tree string="Stock By Location">
+                <field name="product_id"/>
+                <field name="location_id"/>
+                <field name="qty"/>
+                <field name="inventory_at_date"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_stock_by_location_pivot" model="ir.ui.view">
+        <field name="name">stock.by.location.result.pivot</field>
+        <field name="model">stock.by.location.result</field>
+        <field name="arch" type="xml">
+            <pivot>
+                <field name="qty" type="measure"/>
+                <field name="product_id" type="row"/>
+                <field name="location_id" type="col"/>
+            </pivot>
+        </field>
+    </record>
+</odoo>

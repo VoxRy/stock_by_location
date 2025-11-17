@@ -1,0 +1,25 @@
+<odoo>
+    <record id="view_stock_by_location_wizard" model="ir.ui.view">
+        <field name="name">stock.by.location.wizard.form</field>
+        <field name="model">stock.by.location.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Stock By Location">
+                <group>
+                    <field name="product_ids" widget="many2many_tags"/>
+                    <field name="location_ids" widget="many2many_tags"/>
+                    <field name="include_child"/>
+                    <field name="inventory_at_date"/>
+                </group>
+                <footer>
+                    <button name="action_generate_report"
+                            string="Generate"
+                            type="object"
+                            class="btn-primary"/>
+                    <button string="Cancel"
+                            class="btn-secondary"
+                            special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>
